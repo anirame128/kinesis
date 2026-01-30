@@ -1,0 +1,2 @@
+# Daytona Python SDK — required for internal/daytona/simulate.py
+daytona

@@ -1,0 +1,1 @@
+To fix high CPU in Go, first check for rogue goroutines or unoptimized SQL queries.
